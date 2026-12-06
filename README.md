@@ -1,7 +1,7 @@
 # EX No.4.1. CUT SECTION OF SOLIDS
-## DATE:
 
-## AIM
+
+## AIM:
 To create the solid model from given drawing and section the solid model
 
 ## REQUIREMENTS: 
@@ -11,36 +11,44 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1. Create a New Design:
 
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
+Open Autodesk Fusion 360, create a new design, and set the units to match the reference drawing.
+<img width="316" height="531" alt="Screenshot 2026-10-17 223035" src="https://github.com/user-attachments/assets/a583a92d-f5a8-4d6f-a35d-bf115c126ea4" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+2. Create the Base Plate:
 
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
+Select the XY plane and start a sketch. Draw an obround profile with two rounded ends connected by straight lines. Set the overall length to 100 mm, width to 30 mm (R15) and thickness to 10 mm. Finish the sketch and use Extrude to create the base plate.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+3. Add the Mounting Holes:
 
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
+Select the top face of the base plate and start a sketch. Draw two circles of Ø12 mm, positioned at both rounded ends with 70 mm centre-to-centre distance. Use Extrude Cut with Through All to create the holes.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+4. Create the Cylindrical Boss:
 
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
+Start a sketch on the top face of the plate. Draw a circle at the centre with an outside diameter of Ø50 mm. Extrude it to a height of 28 mm using the Join operation.
 
-7.Use extrude option to convert 3D model from sketch
+5. Create the Stepped Center Bore:
 
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
+Select the top face of the boss and start a sketch. Draw a concentric circle of Ø30 mm and cut it to a depth of 6 mm. Then draw a smaller concentric circle of Ø20 mm and cut it through the remaining boss to create the central opening.
 
-8.Use revolve option to convert 2D to 3D.
+6. Add the Radial Hole:
 
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
+Create a sketching plane on the side of the cylindrical boss. Draw a circle of Ø6 mm and position it at the height shown in the drawing (20 mm).
+<img width="311" height="417" alt="WhatsApp Image 2026-12-06 at 10 14 02 PM" src="https://github.com/user-attachments/assets/45e8c9da-8b35-48bd-8685-5bbc497077cd" />
+
+8. Finish and Check the Model:
+
+Add any fillets or chamfers shown in the drawing. Check the model from the top, side, and isometric views, then save the design with an appropriate project name.
+
+<img width="364" height="173" alt="WhatsApp Image 2026-12-06 at 10 14 42 PM" src="https://github.com/user-attachments/assets/4ec6dba1-534c-490e-b808-7839a9bf4281" />
 
 ## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
+<img width="875" height="742" alt="WhatsApp Image 2026-12-06 at 10 07 09 PM" src="https://github.com/user-attachments/assets/4a0e893e-e2ea-4f30-9c78-f03272d448c0" />
+
 
 ## OUTPUT:
+<img width="1013" height="707" alt="WhatsApp Image 2026-12-06 at 10 16 21 PM" src="https://github.com/user-attachments/assets/6bd76f85-a3e4-4cf2-ad3d-bfbe230a87d6" />
 
 ## RESULT:
 
